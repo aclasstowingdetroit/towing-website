@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BUSINESS_NAME — 24/7 Towing & Roadside Assistance</title>
+  <meta name="description" content="BUSINESS_NAME provides 24/7 towing, jump starts, lockout service, and recovery across SERVICE_AREA. Fast, insured, reliable." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BUSINESS_NAME — 24/7 Towing" />
+  <meta property="og:description" content="Fast, trusted towing & roadside assistance. Call PHONE to get help now." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fav / logo placeholder -->
+  <link rel="icon" href="logo.png" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- LocalBusiness structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutomotiveBusiness",
+    "name": "BUSINESS_NAME",
+    "image": "https://example.com/logo.png",
+    "telephone": "tel:+1-555-555-5555",
+    "email": "EMAIL@example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ADDRESS",
+      "addressLocality": "CITY",
+      "addressRegion": "STATE",
+      "postalCode": "ZIP"
+    },
+    "areaServed": "SERVICE_AREA",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "priceRange": "$$",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="logo.png" alt="BUSINESS_NAME logo" class="logo"/>
+        <span class="brand-text">BUSINESS_NAME</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#fleet">Fleet</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a class="phone-btn" href="tel:+15555555555" aria-label="Call now">Call Now<br/><strong>+1 (555) 555-5555</strong></a>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Fast. Reliable. 24/7 Towing & Roadside Assistance</h1>
+          <p>We respond quickly to vehicle breakdowns, accidents, and lockouts across SERVICE_AREA. Fully insured, professional drivers, modern fleet.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+15555555555">Call Now: +1 (555) 555-5555</a>
+            <a class="btn btn-secondary" href="#contact">Request Pickup</a>
+          </div>
+          <ul class="key-list">
+            <li>24/7 response</li>
+            <li>Flatbed towing</li>
+            <li>Accident recovery</li>
+            <li>Fast arrival</li>
+          </ul>
+        </div>
+
+        <div class="hero-image" aria-hidden="true">
+          <!-- Replace with a business photo -->
+          <img src="https://images.unsplash.com/photo-1563720226593-9c6f42f6b5d6?auto=format&fit=crop&w=800&q=60" alt="Tow truck on road">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services container">
+      <h2>Our Services</h2>
+      <p class="lead">Complete roadside support — fast and professional.</p>
+      <div class="grid services-grid">
+        <article class="card">
+          <h3>24/7 Towing</h3>
+          <p>Local & long-distance towing with flatbeds and wheel-lift trucks for all vehicle types.</p>
+        </article>
+
+        <article class="card">
+          <h3>Jump Starts & Battery Service</h3>
+          <p>Dead battery? We can boost or replace on-site to get you moving.</p>
+        </article>
+
+        <article class="card">
+          <h3>Lockout Service</h3>
+          <p>Locked out? Our locksmith-trained technicians will get you back in without damage.</p>
+        </article>
+
+        <article class="card">
+          <h3>Tire Changes</h3>
+          <p>Flat tire roadside replacement and tire transport when needed.</p>
+        </article>
+
+        <article class="card">
+          <h3>Accident Recovery</h3>
+          <p>Accident scene towing & recovery. We’ll coordinate vehicle removal safely and quickly.</p>
+        </article>
+
+        <article class="card">
+          <h3>Winch & Off-Road Recovery</h3>
+          <p>Stuck in mud or snow? Heavy-duty winches and experienced operators handle recoveries.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Fleet -->
+    <section id="fleet" class="section fleet">
+      <div class="container">
+        <h2>Our Fleet</h2>
+        <p class="lead">Modern equipment for any job.</p>
+        <div class="fleet-grid">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=600&q=60" alt="Flatbed tow truck">
+            <figcaption>Flatbed Trucks</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=60" alt="Wheel-lift tow truck">
+            <figcaption>Wheel-lift Units</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1558981403-c7b7eab4f6e6?auto=format&fit=crop&w=600&q=60" alt="Heavy recovery truck">
+            <figcaption>Heavy Recovery</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section container pricing">
+      <h2>Pricing (Estimate)</h2>
+      <p class="lead">Typical starting rates — final price may vary by distance, vehicle size, and conditions.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Local Towing</h3>
+          <strong>$60</strong>
+          <p>Base + per mile</p>
+        </div>
+
+        <div class="price-card">
+          <h3>Flatbed / Heavy</h3>
+          <strong>$90</strong>
+          <p>Base + per mile</p>
+        </div>
+
+        <div class="price-card">
+          <h3>Roadside Service</h3>
+          <strong>$40</strong>
+          <p>Jump starts, lockouts, tire change</p>
+        </div>
+      </div>
+      <p class="note">For accurate pricing, call us with location & vehicle details: <a href="tel:+15555555555">+1 (555) 555-5555</a></p>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section container testimonials">
+      <h2>Customer Reviews</h2>
+      <blockquote>
+        <p>"Called at midnight after a breakdown — they arrived in 20 minutes and were professional the whole time." — Sarah J.</p>
+      </blockquote>
+      <blockquote>
+        <p>"Great rates and no damage to my car. Highly recommended." — Mike D.</p>
+      </blockquote>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact container">
+      <h2>Contact & Request Pickup</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Call Now</h3>
+          <p class="phone-large"><a href="tel:+15555555555">+1 (555) 555-5555</a></p>
+          <h4>Service Area</h4>
+          <p>SERVICE_AREA — we cover highways, city streets, and rural roads.</p>
+
+          <h4>Address</h4>
+          <p>ADDRESS, CITY, STATE ZIP</p>
+
+          <h4>Hours</h4>
+          <p>Open 24/7 — emergency response</p>
+
+          <!-- Map placeholder (replace query with your address) -->
+          <div class="map-wrap" aria-hidden="false">
+            <iframe
+              title="Map"
+              src="https://maps.google.com/maps?q=ADDRESS%20CITY%20STATE&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+        <form id="bookingForm" class="booking-form" method="POST" action="https://formspree.io/f/YOUR_FORMSPREE_ID">
+          <!-- Replace action with your Formspree endpoint or other backend endpoint -->
+          <label for="name">Full name</label>
+          <input id="name" name="name" required placeholder="Jane Doe">
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required placeholder="+1 (555) 555-5555">
+
+          <label for="email">Email (optional)</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com">
+
+          <label for="service">Service needed</label>
+          <select id="service" name="service">
+            <option>Towing</option>
+            <option>Jump Start</option>
+            <option>Lockout</option>
+            <option>Tire Change</option>
+            <option>Recovery</option>
+            <option>Other</option>
+          </select>
+
+          <label for="location">Pickup location (address or GPS)</label>
+          <input id="location" name="location" required placeholder="123 Main St, City">
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Make, model, color, any hazards"></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Request Pickup</button>
+            <a class="btn btn-link" href="tel:+15555555555">Or Call Now</a>
+          </div>
+          <p class="form-note">We typically respond in under 30 minutes for emergencies.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> BUSINESS_NAME. All rights reserved.</p>
+        <p><a href="mailto:EMAIL@example.com">EMAIL@example.com</a> • <a href="tel:+15555555555">+1 (555) 555-5555</a></p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+styles.css
+css
+Copy code
+:root{
+  --max-width:1100px;
+  --accent:#E74C3C;
+  --muted:#6b7280;
+  --bg:#f7f7f8;
+  --card:#ffffff;
+  --radius:10px;
+  --gap:1.2rem;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color-scheme: light;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:1.25rem;
+}
+
+.site-header{
+  background:white;
+  border-bottom:1px solid #e6e6e9;
+  position:sticky;
+  top:0;
+  z-index:40;
+}
+.header-inner{
+  display:flex;
+  gap:1rem;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  text-decoration:none;
+  color:inherit;
+}
+.logo{width:44px;height:44px;object-fit:contain;border-radius:6px}
+.brand-text{font-weight:700}
+
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1rem;align-items:center}
+.nav a{color:var(--muted);text-decoration:none;padding:.4rem .6rem;border-radius:6px}
+.nav a:hover{background:#f3f4f6;color:inherit}
+
+.header-cta{display:flex;gap:.6rem;align-items:center}
+.phone-btn{display:inline-block;padding:.6rem .8rem;background:linear-gradient(90deg,var(--accent),#ff7a63);color:white;border-radius:8px;text-decoration:none;font-weight:700;text-align:center}
+.menu-toggle{display:none;background:none;border:0;font-size:1.2rem}
+
+.hero{
+  padding:2.5rem 0;
+  background:linear-gradient(180deg, #fff 0%, #fbfbfc 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}
+.hero-copy h1{margin:0 0 .5rem;font-size:2rem}
+.hero-copy p{color:var(--muted);margin:0 0 1rem}
+.hero-actions{display:flex;gap:.7rem;margin-bottom:.7rem}
+.btn{display:inline-block;padding:.7rem 1rem;border-radius:8px;text-decoration:none}
+.btn-primary{background:var(--accent);color:white;font-weight:700}
+.btn-secondary{border:1px solid #e6e6e9;color:var(--accent);background:white}
+
+.key-list{display:flex;gap:1rem;margin:1rem 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+
+.hero-image img{width:100%;height:auto;border-radius:12px;object-fit:cover;box-shadow:0 6px 20px rgba(20,20,20,0.06)}
+
+.section{padding:2rem 0}
+.lead{color:var(--muted);margin-bottom:1rem}
+
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid #eee}
+
+.fleet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.fleet-grid figure{margin:0;background:#fff;border-radius:12px;padding:0;overflow:hidden;border:1px solid #eee}
+.fleet-grid img{width:100%;height:140px;object-fit:cover;display:block}
+.fleet-grid figcaption{padding:.6rem;font-weight:600}
+
+.pricing-grid{display:flex;gap:1rem;flex-wrap:wrap}
+.price-card{background:var(--card);padding:1rem;border-radius:12px;border:1px solid #eee;flex:1;min-width:200px}
+
+.testimonials blockquote{background:#fff;padding:1rem;border-radius:10px;border-left:4px solid var(--accent);margin:0 0 0.6rem}
+
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:1.25rem;align-items:start}
+.contact-info p, .contact-info h4{margin:.25rem 0}
+.map-wrap{margin-top:1rem;border-radius:12px;overflow:hidden;border:1px solid #eee}
+.map-wrap iframe{width:100%;height:260px;border:0;display:block}
+
+.booking-form{background:var(--card);padding:1rem;border-radius:12px;border:1px solid #eee;display:flex;flex-direction:column;gap:.6rem}
+.booking-form label{font-size:.85rem;color:var(--muted)}
+.booking-form input,.booking-form textarea,.booking-form select{padding:.6rem;border-radius:8px;border:1px solid #e6e6e9}
+.form-actions{display:flex;gap:.6rem;align-items:center;margin-top:.5rem}
+.btn-link{background:none;border:0;color:var(--muted);text-decoration:underline;padding:0}
+
+.site-footer{padding:1rem 0;background:#fff;border-top:1px solid #eee}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+
+.note,.form-note{color:var(--muted);font-size:.9rem}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1rem}
+  .contact-grid{grid-template-columns:1fr}
+  .container{padding:1rem}
+  .nav{display:none}
+  .menu-toggle{display:inline-block}
+  .hero-copy h1{font-size:1.6rem}
+}
+
+/* simple focus states */
+a:focus, button:focus, input:focus, textarea:focus, select:focus {
+  outline:3px solid rgba(14,165,233,0.15);
+  outline-offset:2px;
+  border-color:#0ea5e9;
+}
+script.js
+javascript
+Copy code
+// Basic interactive behavior: menu toggle, year, simple client-side form validation
+
+document.addEventListener('DOMContentLoaded', function () {
+  // Year
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('menu-toggle');
+  const nav = document.getElementById('nav');
+  if (menuToggle && nav) {
+    menuToggle.addEventListener('click', function () {
+      const expanded = this.getAttribute('aria-expanded') === 'true';
+      this.setAttribute('aria-expanded', String(!expanded));
+      if (!expanded) {
+        nav.style.display = 'block';
+      } else {
+        nav.style.display = '';
+      }
+    });
+
+    // close nav on link click (mobile)
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      if (window.innerWidth <= 900) {
+        nav.style.display = '';
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+    }));
+  }
+
+  // Smooth scroll for internal links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e){
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    });
+  });
+
+  // Simple client-side validation for booking form
+  const form = document.getElementById('bookingForm');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      const name = form.querySelector('#name').value.trim();
+      const phone = form.querySelector('#phone').value.trim();
+      const location = form.querySelector('#location').value.trim();
+
+      if (!name || !phone || !location) {
+        e.preventDefault();
+        alert('Please fill in your name, phone and pickup location so we can help you quickly.');
+        return false;
+      }
+
+      // If using Formspree or similar, action attribute handles submission.
+      // Optionally show a loading state:
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending…';
+      }
+    });
+  }
+});
